@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lafto 11D | The Goated Ones</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #080808, #191932, #080808);
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+  padding: 30px 15px;
+}
+
+h1 {
+  color: #00eaff;
+  font-size: 32px;
+  text-shadow: 0 0 15px #00eaff;
+}
+
+.subtitle {
+  color: #aaa;
+  letter-spacing: 3px;
+}
+
+.container {
+  max-width: 600px;
+  margin: 35px auto;
+}
+
+button {
+  width: 90%;
+  max-width: 350px;
+  padding: 17px;
+  margin: 10px;
+  border: 2px solid #00eaff;
+  border-radius: 14px;
+  background: #111;
+  color: white;
+  font-size: 19px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #00eaff;
+  color: black;
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00eaff;
+}
+
+.card {
+  display: none;
+  background: #17172b;
+  border: 1px solid #00eaff;
+  border-radius: 20px;
+  padding: 25px;
+  margin-top: 25px;
+  box-shadow: 0 0 25px #00eaff44;
+  animation: appear 0.4s ease;
+}
+
+.card h2 {
+  color: #00eaff;
+  font-size: 27px;
+}
+
+.card p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.footer {
+  margin-top: 60px;
+  color: #666;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>LA FTO SECONDARY SCHOOL</h1>
+<p class="subtitle">GRADE 11D • LEGENDS ONLY</p>
+
+<div class="container">
+
+  <h2>Choose Your Character 👑</h2>
+
+  <button onclick="show('ezana')">🔥 EZANA</button>
+
+  <button onclick="show('trio')">🐐 HCY / MSN</button>
+
+  <div id="ezana" class="card">
+    <h2>DIQALA EZANA 💀</h2>
+    <p>
+      The legendary Diqala of 11D.<br><br>
+      ❌ Can't read English.<br>
+      ❌ Can't text.<br>
+      🎤 Communication system: VOICE ONLY.<br>
+      🦷 Square root teeth.<br><br>
+      A walking mystery. Even Google Translate
+      gave up on this one.
+    </p>
+  </div>
+
+  <div id="trio" class="card">
+    <h2>THE GOATED TRIO 🐐</h2>
+    <p>MSN? BBC? Nah. HCY is the real deal.</p>
+
+    <button onclick="show('husun')">👑 1. HUSUN</button>
+    <button onclick="show('capital')">🔥 2. CAPITAL</button>
+    <button onclick="show('yeab')">💪 3. YEAB</button>
+  </div>
+
+  <div id="husun" class="card">
+    <h2>HUSUN 👑</h2>
+    <p>
+      The captain of the trio.<br><br>
+      📏 Tall.<br>
+      🧠 Highest IQ in the trio.<br>
+      😎 Nonchalant.<br>
+      😂 Funny.<br>
+      💪 Muscular.<br><br>
+      Not just a player. He's the whole game.
+    </p>
+  </div>
+
+  <div id="capital" class="card">
+    <h2>CAPITAL 🐐</h2>
+    <p>
+      The definition of confidence.<br><br>
+      📏 Tall.<br>
+      😎 Nonchalant.<br>
+      🧠 Over mid IQ.<br>
+      👑 Certified member of HCY.<br><br>
+      Doesn't chase the spotlight.
+      The spotlight follows him.
+    </p>
+  </div>
+
+  <div id="yeab" class="card">
+    <h2>YEAB 💪</h2>
+    <p>
+      The funny muscle machine.<br><br>
+      📏 Tall.<br>
+      😂 Funny.<br>
+      💪 Muscular.<br>
+      🐐 Official HCY member.<br><br>
+      One joke away from making the
+      whole classroom lose control.
+    </p>
+  </div>
+
+</div>
+
+<p class="footer">
+  LAFTО 11D © 2026 | HCY IS DIFFERENT 🐐
+</p>
+
+<script>
+function show(id) {
+  document.querySelectorAll('.card').forEach(card => {
+    card.style.display = 'none';
+  });
+
+  document.getElementById(id).style.display = 'block';
+
+  document.getElementById(id).scrollIntoView({
+    behavior: 'smooth',
+    block: 'center'
+  });
+}
+</script>
+
+</body>
+</html>
